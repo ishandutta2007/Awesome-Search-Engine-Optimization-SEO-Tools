@@ -59,6 +59,7 @@ Leading commercial SaaS platforms ranked by company scale (market capitalization
 | **[SpyFu](https://www.spyfu.com/)** | ~$15M ARR (~$80M Valuation) | $39/month (Basic Tier) | **Free forever search** with limited results (first 5 results displayed per search); 30-day money-back guarantee | Historical competitor PPC/SEO keyword intelligence, domain ad history, and keyword group tracking |
 | **[Moz Pro](https://moz.com/)** | ~$40M Revenue (Acquired by iContact / Ziff Davis) | $99/month (Standard Tier) | **30-day free trial** of Moz Pro (full access with 5,000 tracked keywords, credit card required) plus 3 free searches/day | Domain Authority (DA) metric, Link Explorer, Page Authority, on-page optimization, and local SEO citations |
 | **[Ubersuggest](https://neilpatel.com/ubersuggest/)** | ~$10M–$15M ARR (NP Digital) | $29/month (or $290 lifetime deal) | **Free forever plan** with 3 search queries/day, 1 domain project, and 150 site audit crawl limits | Cost-effective keyword ideation, basic backlink audits, traffic estimations, and daily rank tracking |
+| **[Fenn.sh](https://fenn.sh/)** | Early-stage, founder-led (San Francisco, CA) | $29/month (Starter, 1 website, 10 tracked prompts) | **No free tier**; demo on request | Answer-engine optimization (AEO): checks whether ChatGPT, Gemini, Perplexity and Claude mention your brand, which competitors they name instead, and drafts page copy, FAQ answers and schema fixes |
 
 ---
 
